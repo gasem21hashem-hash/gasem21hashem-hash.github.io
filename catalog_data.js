@@ -791,7 +791,7 @@ var SITE_DATA = {
       "material": "قماش كانفاس فاخر / نسيج جليتر مقاوم للرطوبة والماء وقابل للغسيل",
       "dimensions": "قطعة واحدة متصلة حسب مقاس الجدار (م²)",
       "origin": "مستورد نخب أول",
-      "textureImage": "images/tex_st_0018.jpg"
+      "textureImage": "images/tex3_st_0018.jpg"
     },
     {
       "code": "ST-0019",
@@ -814,7 +814,7 @@ var SITE_DATA = {
       "material": "قماش كانفاس فاخر / نسيج جليتر مقاوم للرطوبة والماء وقابل للغسيل",
       "dimensions": "قطعة واحدة متصلة حسب مقاس الجدار (م²)",
       "origin": "مستورد نخب أول",
-      "textureImage": "images/tex_st_0019.jpg"
+      "textureImage": "images/tex3_st_0019.jpg"
     },
     {
       "code": "ST-0121",
@@ -837,7 +837,7 @@ var SITE_DATA = {
       "material": "قماش كانفاس فاخر / نسيج جليتر مقاوم للرطوبة والماء وقابل للغسيل",
       "dimensions": "قطعة واحدة متصلة حسب مقاس الجدار (م²)",
       "origin": "مستورد نخب أول",
-      "textureImage": "images/tex_st_0121.jpg"
+      "textureImage": "images/tex3_st_0121.jpg"
     },
     {
       "code": "ST-0123",
@@ -860,7 +860,7 @@ var SITE_DATA = {
       "material": "قماش كانفاس فاخر / نسيج جليتر مقاوم للرطوبة والماء وقابل للغسيل",
       "dimensions": "قطعة واحدة متصلة حسب مقاس الجدار (م²)",
       "origin": "مستورد نخب أول",
-      "textureImage": "images/tex_st_0123.jpg"
+      "textureImage": "images/tex3_st_0123.jpg"
     },
     {
       "code": "ST-0125",
@@ -883,7 +883,7 @@ var SITE_DATA = {
       "material": "قماش كانفاس فاخر / نسيج جليتر مقاوم للرطوبة والماء وقابل للغسيل",
       "dimensions": "قطعة واحدة متصلة حسب مقاس الجدار (م²)",
       "origin": "مستورد نخب أول",
-      "textureImage": "images/tex_st_0125.jpg"
+      "textureImage": "images/tex3_st_0125.jpg"
     },
     {
       "code": "ST-0128",
